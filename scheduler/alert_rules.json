@@ -1,0 +1,12 @@
+{
+  "default_rules": {
+    "price_change_pct_threshold": 5.0,
+    "sentiment_change_threshold": "negative",
+    "check_interval_minutes": 60
+  },
+  "symbols": ["INFY", "TCS", "WIPRO", "HCLTECH"],
+  "notifications": {
+    "slack_enabled": true,
+    "console_enabled": true
+  }
+}
